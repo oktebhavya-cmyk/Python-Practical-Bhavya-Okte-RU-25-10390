@@ -1,7 +1,7 @@
 # Python Practical Assignment
 
-- **Name:** Irfan Ansari
-- **Roll Number/ERP ID:** RU-25-10600
+- **Name:** Bhavya Okte
+- **Roll Number/ERP ID:** RU-25-10390
 
 | Unit | Questions attempted |
 |------|---------------------|
